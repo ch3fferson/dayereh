@@ -3,6 +3,14 @@
     <channel>
         <title>رادیو بین‌المللی فرانسه فارسی</title>
         <item>
+            <pubDate>2026-12-05 12:15:50</pubDate>
+            <title>ایران: جنگنده اف-۱۶ آمریکا هدف آتش خودی قرار گرفت</title>
+            <description>قرارگاه مرکزی خاتم‌الانبیا روز شنبه اعلام کرد که جنگنده آمریکایی از نوع اف-۱۶ که روز جمعه در نزدیکی تنگه هرمز سقوط کرد، بر اثر آتش خودی سرنگون شده است. دونالد ترامپ، رئیس‌جمهور آمریکا، روز جمعه گفته بود هنوز مشخص نیست دقیقاً چه اتفاقی برای این هواپیما رخ داده و آیا جنگنده بر اثر اصابت موشک سرنگون شده یا دچار نقص فنی شده است.</description>
+            <link>https://htmlpreview.github.io/?https://raw.githubusercontent.com/ch3fferson/dayereh/refs/heads/main/feeds/view/index.html#1ac702ac03f5</link>
+            <media:content url="https://raw.githubusercontent.com/ch3fferson/dayereh/main/feeds/view/media/rfi.fr-1ac702ac03f5.jpg" medium="image" type="image/jpeg" />
+            <media:thumbnail url="https://raw.githubusercontent.com/ch3fferson/dayereh/main/feeds/view/media/rfi.fr-1ac702ac03f5.jpg" />
+        </item>
+        <item>
             <pubDate>2026-12-04 11:56:35</pubDate>
             <title>اجلاس اکو؛ پزشکیان خواستار تداوم همکاری کشورهای «دوست و همسایه» با ایران شد</title>
             <description>هجدهمین اجلاس سران سازمان همکاری اقتصادی (اکو) در حالی در تهران برگزار شد که مسعود پزشکیان رئیس جمهوری ایران، در دیدار با همتای عراقی خود، نزار آمیدی از انتظار ایران از کشورهای «دوست و همسایه» برای ادامۀ همکاری آنها با جمهوری اسلامی ایران گفت. در این اجلاس شهباز شریف، نخست‌وزیر پاکستان نیز شرکت داشت. او در ملاقات با رئیس جمهوری ایران خویشتن‌داری، گفت‌وگو و دیپلماسی را تنها مسیر برای دستیابی به صلح و ثبات خوانده و بر آمادگی پاکستان برای ایفای نقشی سازنده در تحقق این هدف تأکید کرد.</description>
@@ -129,14 +137,6 @@
             <link>https://htmlpreview.github.io/?https://raw.githubusercontent.com/ch3fferson/dayereh/refs/heads/main/feeds/view/index.html#383e67832cfb</link>
             <media:content url="https://raw.githubusercontent.com/ch3fferson/dayereh/main/feeds/view/media/rfi.fr-383e67832cfb.jpg" medium="image" type="image/jpeg" />
             <media:thumbnail url="https://raw.githubusercontent.com/ch3fferson/dayereh/main/feeds/view/media/rfi.fr-383e67832cfb.jpg" />
-        </item>
-        <item>
-            <pubDate>2026-12-02 19:58:30</pubDate>
-            <title>پروفسور آلن کارپانتیه، جراح فرانسوی پیشگام دریچه‌های قلب و طراح قلب مصنوعیِ کامل درگذشت</title>
-            <description>پروفسور آلن کارپانتیه*، جراح و پژوهشگر برجسته فرانسوی که به عنوان پیشگام جراحی مدرن قلب و طراح قلب مصنوعی کامل «کارمَت»* در جهان شناخته می‌شد، روز سه‌شنبه ۱۱ آذر، در سن ۹۳ سالگی درگذشت.</description>
-            <link>https://htmlpreview.github.io/?https://raw.githubusercontent.com/ch3fferson/dayereh/refs/heads/main/feeds/view/index.html#44aa52d6fb38</link>
-            <media:content url="https://raw.githubusercontent.com/ch3fferson/dayereh/main/feeds/view/media/rfi.fr-44aa52d6fb38.jpg" medium="image" type="image/jpeg" />
-            <media:thumbnail url="https://raw.githubusercontent.com/ch3fferson/dayereh/main/feeds/view/media/rfi.fr-44aa52d6fb38.jpg" />
         </item>
     </channel>
 </rss>
