@@ -3,6 +3,14 @@
     <channel>
         <title>رادیو بین‌المللی فرانسه فارسی</title>
         <item>
+            <pubDate>2026-12-13 12:23:00</pubDate>
+            <title>سپاه پاسداران می‌گوید سه نفتکش دیگر در تنگۀ هرمز با مین‌های دریایی اصابت کرده و آتش گرفتند</title>
+            <description>نیروی دریایی سپاه پاسداران اعلام کرد که از شنبه شب بدین‌سو، سه نفتکش در تنگۀ هرمز با مین‌های دریایی برخورد کرده و آتش‌ گرفته‌اند. ایران هشدار داده که کشتی‌هایی که دستورالعمل‌های دریایی آن را نادیده بگیرند، با اقدام روبرو خواهند شد. در سوی دیگر، درگیری‌ها میان حوثی‌ها و عربستان سعودی نیز همچنان ادامه دارد و در تازه‌ترین مورد، ائتلاف به رهبری عربستان اعلام کرده که یک پهپاد حوثی‌ها را که به سمت ریاض شلیک شده بود، هدف قرار داده است.</description>
+            <link>https://htmlpreview.github.io/?https://raw.githubusercontent.com/ch3fferson/dayereh/refs/heads/main/feeds/view/index.html#f7bb1da4d452</link>
+            <media:content url="https://raw.githubusercontent.com/ch3fferson/dayereh/main/feeds/view/media/rfi.fr-f7bb1da4d452.jpg" medium="image" type="image/jpeg" />
+            <media:thumbnail url="https://raw.githubusercontent.com/ch3fferson/dayereh/main/feeds/view/media/rfi.fr-f7bb1da4d452.jpg" />
+        </item>
+        <item>
             <pubDate>2026-12-12 12:15:35</pubDate>
             <title>ادامۀ حملات متقابل حوثی‌ها و عربستان؛ شبه‌نظامیان مورد حمایت ایران به گارد ساحلی در عدن نیز حمله کردند</title>
             <description>از شب گذشته بدین‌سو، حملات متقابل در یمن و عربستان همچنان ادامه داشته است. مقام‌های یمنی، روز شنبه اعلام کردند که در پی حملۀ حوثی‌ها به نیروهای گارد ساحلی در عدن، چهار نفر کشته شده‌اند. این حمله که در آن از سه پهپاد استفاده شد، در تلافی توقیف شناوری صورت گرفته که مشکوک به قاچاق سلاح‌های ایرانی برای این گروه بود. در کنار این، حوثی‌ها پیشتر از حملات ائتلاف به رهبری عربستان در صنعا، تعز و بیضا خبر دادند. عربستان هم گفته‌ که در ساعات پسین ٢ پهپاد و ٢ موشک بالستیک حوثی‌ها را رهگیری کرده است.</description>
@@ -129,14 +137,6 @@
             <link>https://htmlpreview.github.io/?https://raw.githubusercontent.com/ch3fferson/dayereh/refs/heads/main/feeds/view/index.html#9b69ab1cabf1</link>
             <media:content url="https://raw.githubusercontent.com/ch3fferson/dayereh/main/feeds/view/media/rfi.fr-9b69ab1cabf1.jpg" medium="image" type="image/jpeg" />
             <media:thumbnail url="https://raw.githubusercontent.com/ch3fferson/dayereh/main/feeds/view/media/rfi.fr-9b69ab1cabf1.jpg" />
-        </item>
-        <item>
-            <pubDate>2026-12-10 18:10:21</pubDate>
-            <title>توت‌فرنگی؛ میوۀ امید برای یک کشاورز در نوار غزه</title>
-            <description>برای نخستین بار از زمان آغاز جنگ در نوار غزه در سال ۲۰۲۳، کشاورزی به نام لوای خضیر توانسته است در مکانی غیرمعمول و کیلومترها دورتر از خانه‌اش در شمال غزه، با موفقیت توت‌فرنگی کشت کند.</description>
-            <link>https://htmlpreview.github.io/?https://raw.githubusercontent.com/ch3fferson/dayereh/refs/heads/main/feeds/view/index.html#7d7b2218cb33</link>
-            <media:content url="https://raw.githubusercontent.com/ch3fferson/dayereh/main/feeds/view/media/rfi.fr-7d7b2218cb33.jpg" medium="image" type="image/jpeg" />
-            <media:thumbnail url="https://raw.githubusercontent.com/ch3fferson/dayereh/main/feeds/view/media/rfi.fr-7d7b2218cb33.jpg" />
         </item>
     </channel>
 </rss>
