@@ -3,6 +3,14 @@
     <channel>
         <title>رادیو بین‌المللی فرانسه فارسی</title>
         <item>
+            <pubDate>2026-12-18 12:01:52</pubDate>
+            <title>عراقچی: درصورت افزایش فشارهای اقتصادی، شروط ایران سخت‌گیرانه‌تر خواهد شد</title>
+            <description>عباس عراقچی، وزیر خارجۀ ایران می‌گوید پیام‌هایی میان ایران و آمریکا رد و بدل می‌شود، اما در حال حاضر هیچ‌گونه روند مذاکرۀ جدی در جریان نیست. او با تاکید بر پذیرفته‌شدن شروط تهران، هشدار داده که اگر فشارها بر تهران افزایش یابد، ایران ممکن است شروط سخت‌گیرانه‌تری را مطرح کند. در همین حال، وزیر خارجۀ بریتانیا و چند کشور خاورمیانه، شامل عربستان سعودی، برای گفتگو در مورد جنگ ایران و تنگۀ هرمز، امروز در برلین گفتگو می‌کنند.</description>
+            <link>https://htmlpreview.github.io/?https://raw.githubusercontent.com/ch3fferson/dayereh/refs/heads/main/feeds/view/index.html#daa2fc680900</link>
+            <media:content url="https://raw.githubusercontent.com/ch3fferson/dayereh/main/feeds/view/media/rfi.fr-daa2fc680900.jpg" medium="image" type="image/jpeg" />
+            <media:thumbnail url="https://raw.githubusercontent.com/ch3fferson/dayereh/main/feeds/view/media/rfi.fr-daa2fc680900.jpg" />
+        </item>
+        <item>
             <pubDate>2026-12-17 12:05:08</pubDate>
             <title>پیامد جنگ و تحریم: اقتصاد ایران همچنان کوچک‌تر می‌شود</title>
             <description>در حالی که در ایران رشد اقتصادی باز هم منفی اعلام شده، جنگ میان حوثی‌ها و عربستان یک میلیون یمنی را به آستانۀ فاجعۀ انسانی رسانده است. با اینهمه، مقامات نظامی جمهوری اسلامی ادعا می‌کنند که در حال شکستن محاصرۀ دریایی‌اند. واشنگتن نیز که در مورد سیاست‌هایش در خاورمیانه دچار اختلاف نظر است، ظاهراً امید دارد که فشار سنگین اقتصادی تهران را به‌راه بیاورد.</description>
@@ -129,14 +137,6 @@
             <link>https://htmlpreview.github.io/?https://raw.githubusercontent.com/ch3fferson/dayereh/refs/heads/main/feeds/view/index.html#fa05e74dcf4f</link>
             <media:content url="https://raw.githubusercontent.com/ch3fferson/dayereh/main/feeds/view/media/rfi.fr-fa05e74dcf4f.jpg" medium="image" type="image/jpeg" />
             <media:thumbnail url="https://raw.githubusercontent.com/ch3fferson/dayereh/main/feeds/view/media/rfi.fr-fa05e74dcf4f.jpg" />
-        </item>
-        <item>
-            <pubDate>2026-12-16 12:57:14</pubDate>
-            <title>حمیدرضا عزیزی: با آسیب «محور مقاومت»، ابزارهای ایران در جنگ ترکیبی تغییر می‌کند</title>
-            <description>در ماه‌های اخیر، هشدارهای بمب‌گذاری پروازهای اروپا را مختل کرده، سیستم‌های یخچال بیش از ٧٠٠ سوپرمارکت در فرانسه هک شده و دولت فرانسه، رسماً ایران را مسئول این حملۀ سایبری دانسته است. این‌ها جنگ به معنای کلاسیک نیست، اما صلح هم نیست. اصطلاحی که برای چنین وضعیتی به کار می‌رود «جنگ ترکیبی» است، عبارتی که توافق چندانی بر سر معنا یا حتی درستی آن وجود ندارد. برای فهم بهتر این مفهوم و نگاه به آن از زاویۀ ایران، در بخش فارسی رادیو بین‌المللی فرانسه با حمیدرضا عزیزی، تحلیل‌گر ارشد امور ایران در گروه بحران گفت‌وگو کردیم که اخیراً کتابی دربارۀ محور مقاومت منتشر کرده‌اند. ترجمۀ فارسی این کتاب نیز با عنوان «بازدارندگی ناتمام» منتشر شده و روند شکل‌گیری و تحول شبکۀ محور مقاومت را از آغاز تا دوران اوج و سپس دورۀ چالش‌ها بررسی می‌کند.</description>
-            <link>https://htmlpreview.github.io/?https://raw.githubusercontent.com/ch3fferson/dayereh/refs/heads/main/feeds/view/index.html#3a3a8f7e3829</link>
-            <media:content url="https://raw.githubusercontent.com/ch3fferson/dayereh/main/feeds/view/media/rfi.fr-3a3a8f7e3829.jpg" medium="image" type="image/jpeg" />
-            <media:thumbnail url="https://raw.githubusercontent.com/ch3fferson/dayereh/main/feeds/view/media/rfi.fr-3a3a8f7e3829.jpg" />
         </item>
     </channel>
 </rss>
