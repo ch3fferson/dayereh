@@ -19,6 +19,14 @@
             <media:thumbnail url="https://raw.githubusercontent.com/ch3fferson/dayereh/main/feeds/view/media/rfi.fr-e4e34dec327c.jpg" />
         </item>
         <item>
+            <pubDate>2026-12-19 19:11:11</pubDate>
+            <title>اتحادیۀ اروپا حملات پهپادی روسیه به کشتی‌های تجاری در نزدیکی سواحل رومانی را به‌شدت محکوم کرد</title>
+            <description>اتحادیۀ اروپا روز شنبه حملات پهپادی منتسب به روسیه علیه کشتی‌های تجاری در دریای سیاه را، که روز جمعه در نزدیکی سواحل رومانی رخ داد، به‌شدت محکوم کرد.</description>
+            <link>https://htmlpreview.github.io/?https://raw.githubusercontent.com/ch3fferson/dayereh/refs/heads/main/feeds/view/index.html#d23b7e088e91</link>
+            <media:content url="https://raw.githubusercontent.com/ch3fferson/dayereh/main/feeds/view/media/rfi.fr-d23b7e088e91.jpg" medium="image" type="image/jpeg" />
+            <media:thumbnail url="https://raw.githubusercontent.com/ch3fferson/dayereh/main/feeds/view/media/rfi.fr-d23b7e088e91.jpg" />
+        </item>
+        <item>
             <pubDate>2026-12-19 17:46:28</pubDate>
             <title>انفجار در معدن زغال‌سنگ هند؛ شمار قربانیان به ۴۲ نفر رسید</title>
             <description>عملیات امداد در معدن زغال‌سنگ حادثه‌دیده در شرق هند، شامگاه جمعه و پس از تعمیر سیستم تهویه از سر گرفته شد. مالک معدن با اعلام این خبر گفت تیم‌های نجات پیش‌تر ٩‬ جسد دیگر را در زیر زمین پیدا کرده‌اند و به این ترتیب شمار جانباختگان به ۴۲ نفر افزایش یافته است.</description>
@@ -129,14 +137,6 @@
             <link>https://htmlpreview.github.io/?https://raw.githubusercontent.com/ch3fferson/dayereh/refs/heads/main/feeds/view/index.html#30a7e0bbdbe0</link>
             <media:content url="https://raw.githubusercontent.com/ch3fferson/dayereh/main/feeds/view/media/rfi.fr-30a7e0bbdbe0.jpg" medium="image" type="image/jpeg" />
             <media:thumbnail url="https://raw.githubusercontent.com/ch3fferson/dayereh/main/feeds/view/media/rfi.fr-30a7e0bbdbe0.jpg" />
-        </item>
-        <item>
-            <pubDate>2026-12-17 18:07:18</pubDate>
-            <title>مکرون در بزرگداشت یکی از آخرین بازماندگان اردوگاه آشویتس: با تمام قوا باید با یهودستیزی مبارزه کرد</title>
-            <description>امانوئل مکرون، رئیس‌جمهور فرانسه، روز پنجشنبه در مراسم بزرگداشت ملی «ژینت کولینکا»، یکی از آخرین بازماندگان اردوگاه آشویتس، گفت که باید با تمام قوا علیه یهودستیزی مبارزه کرد. ژینت کولینکا، که در ۱۹ سالگی به دلیل یهودی بودن به آشویتس تبعید شده بود، در ۹ دسامبر در ۱۰۱ سالگی درگذشت. مراسم بزرگداشت او تحت‌الشعاع جنجالی پیرامون حضور نمایندگان حزب راست افراطی قرار گرفت که خانوادۀ کولینکا با آن مخالف بودند.</description>
-            <link>https://htmlpreview.github.io/?https://raw.githubusercontent.com/ch3fferson/dayereh/refs/heads/main/feeds/view/index.html#8d8cf979b98a</link>
-            <media:content url="https://raw.githubusercontent.com/ch3fferson/dayereh/main/feeds/view/media/rfi.fr-8d8cf979b98a.jpg" medium="image" type="image/jpeg" />
-            <media:thumbnail url="https://raw.githubusercontent.com/ch3fferson/dayereh/main/feeds/view/media/rfi.fr-8d8cf979b98a.jpg" />
         </item>
     </channel>
 </rss>
