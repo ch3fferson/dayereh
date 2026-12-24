@@ -1,7 +1,13 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:media="http://search.yahoo.com/mrss/" version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
     <channel>
         <title>رادیو بین‌المللی فرانسه فارسی</title>
+        <item>
+            <pubDate>2026-12-24 12:24:56</pubDate>
+            <title>هشدار تازۀ ترامپ به تهران: اگر رفتارتان را تغییر ندهید، کار را یکسره می‌کنیم</title>
+            <description>دونالد ترامپ، رئیس‌جمهوری ایالات متحده، با وجود رد احتمال اقدام نظامی فوری علیه تهران، بار دیگر ایران را تهدید کرد و گفت اگر این کشور رفتارش را اصلاح نکند، کار را یک‌سره می‌کند. این هشدار در حالی مطرح می‌شود که تنش‌های منطقه‌ای با ادامۀ حملات حوثی‌ها به تأسیسات انرژی عربستان سعودی، هدف قرار گرفتن نفتکش‌ها در آب‌های خلیج فارس و سواحل عمان همچنان ادامه دارد.</description>
+            <link>https://htmlpreview.github.io/?https://raw.githubusercontent.com/ch3fferson/dayereh/refs/heads/main/feeds/view/index.html#3ea482024d5f</link>
+        </item>
         <item>
             <pubDate>2026-12-23 12:01:44</pubDate>
             <title>نخستین دیدار ترامپ و آیزنکوت: «هیچ برنامۀ فوری» برای حمله به ایران روی دست نیست</title>
@@ -97,14 +103,6 @@
             <title>مکرون از نیروهای حافظ صلح فرانسوی در لبنان بازدید می‌کند</title>
             <description>در آستانۀ پایان مأموریت نیروی حافظ صلح سازمان ملل در لبنان، امانوئل مکرون، رئیس‌جمهور فرانسه، روز دوشنبه، از سربازان فرانسوی که درچارچوب این نیروها فعالیت می‌کنند، بازدید می‌کند. این سفر درحالی انجام می‌شود خلع سلاح گروه حزب‌الله توسط دولت، به یک بحران سیاسی تبدیل شده است.</description>
             <link>https://htmlpreview.github.io/?https://raw.githubusercontent.com/ch3fferson/dayereh/refs/heads/main/feeds/view/index.html#83d933dcce4a</link>
-        </item>
-        <item>
-            <pubDate>2026-12-20 12:24:29</pubDate>
-            <title>تجمع هواداران حزب‌الله در بیروت؛ بزرگ‌ترین تظاهرات ضد دولتی هفته‌های اخیر</title>
-            <description>در پی تشدید اختلافات و کشمکش بر سر قدرت میان حزب‌الله و مقام‌های دولتی لبنان، هزاران نفر از هواداران این گروه، روز یکشنبه، از مناطق مختلف لبنان وارد بیروت شدند تا در بزرگ‌ترین تظاهرات ضد دولتی هفته‌های اخیر شرکت کنند. تجمع امروز، بزرگ‌ترین نمایش حمایت مردمی از حزب‌الله از زمان تصمیم دولت برای ارجاع پروندۀ محمولۀ سلاح توقیف‌شدۀ متعلق به این گروه به عالی‌ترین مرجع قضایی لبنان برای رسیدگی به جرائم مرتبط با امنیت ملی به شمار می‌رود.</description>
-            <link>https://htmlpreview.github.io/?https://raw.githubusercontent.com/ch3fferson/dayereh/refs/heads/main/feeds/view/index.html#6a6c1b42af8f</link>
-            <media:content url="https://raw.githubusercontent.com/ch3fferson/dayereh/main/feeds/view/media/rfi.fr-6a6c1b42af8f.jpg" medium="image" type="image/jpeg" />
-            <media:thumbnail url="https://raw.githubusercontent.com/ch3fferson/dayereh/main/feeds/view/media/rfi.fr-6a6c1b42af8f.jpg" />
         </item>
     </channel>
 </rss>
